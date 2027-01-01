@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2027-01-01T19:17:00+09:00",
+  "verifiedAt": "2027-01-02T05:54:31.576+09:00",
   "items": [
     {
       "id": "galaxy-campus-welcome-2027-01",
@@ -144,9 +144,9 @@
       "summary": "새해 소망을 표현하는 어린이 미술 프로그램이에요.",
       "kind": "firstCome",
       "startAt": "2026-12-22T16:00:00+09:00",
-      "endAt": "2027-01-09T01:00:00+09:00",
-      "period": "2026. 12. 22. 16:00 ~ 2027. 1. 9. 01:00",
-      "usePeriod": "2027. 1. 2. ~ 1. 9. 중 선택 회차",
+      "endAt": "2027-01-09T00:00:00+09:00",
+      "period": "2026. 12. 22. 16:00부터, 최종 회차 당일 00:00 전까지 (현재 예약 마감)",
+      "usePeriod": "1월 2일 또는 9일 11:00–11:50",
       "location": "송파 청년아티스트센터",
       "eligibility": "초등학생, 회차 정원 5명, 예약당 1명",
       "conditions": [
@@ -159,14 +159,15 @@
         "원하는 회차의 신청 조건과 남은 정원을 확인해요.",
         "예약 확정 여부와 방문일을 체크해요."
       ],
-      "caution": "회차별 선착순이므로 기간 중에도 마감될 수 있어요. 이용 당일 01:00까지 접수 기준이 표시되어 있으며 취소는 이용일 하루 전까지예요.",
+      "caution": "공식 예약 페이지에 현재 예약 마감으로 표시돼요. 안내 표의 01:00과 달리 주최 기관은 이용일 00:00 이후 당일 신청·취소를 금지해요. 대기는 확정이 아니며 참가자 2명 미만이면 폐강돼요.",
       "sourceName": "서울특별시 공공서비스예약 공식 안내",
       "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261212134919156916",
-      "verifiedOn": "2027-01-01",
-      "reviewBy": "2027-01-02",
+      "verifiedOn": "2027-01-02",
+      "reviewBy": "2027-01-03",
       "costWon": 0,
       "rewardType": "service",
-      "participation": "simple"
+      "participation": "simple",
+      "withdrawn": true
     },
     {
       "id": "seoul-life-museum-family-2027",
@@ -193,14 +194,15 @@
         "참여 가능한 회차의 정원을 확인해요.",
         "1월 8일 발표 및 문자 안내를 확인해요."
       ],
-      "caution": "현장 참여 교육이며 선착순으로 조기 마감될 수 있어요. 박물관 본문 마감 연도 오기는 접수기간 표 및 서울시 소식과 대조했어요.",
-      "sourceName": "서울생활사박물관 공식 교육예약",
-      "sourceUrl": "https://museum.seoul.go.kr/sulm/board/NR_boardView.do?bbsCd=1005&seq=20261208111526743",
-      "verifiedOn": "2027-01-01",
-      "reviewBy": "2027-01-02",
+      "caution": "공식 예약 페이지에서 예약 마감이 확인됐어요. 기존 예약의 운영 여부는 주최 기관에서 확인하세요.",
+      "sourceName": "서울특별시 공공서비스예약 · 서울생활사박물관",
+      "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?locale=ko&rsv_svc_id=S261208093048772565",
+      "verifiedOn": "2027-01-02",
+      "reviewBy": "2027-01-03",
       "costWon": 0,
       "rewardType": "service",
-      "participation": "simple"
+      "participation": "simple",
+      "withdrawn": true
     },
     {
       "id": "ddp-busking-2027-01",
