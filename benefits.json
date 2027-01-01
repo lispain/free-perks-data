@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2027-01-01T19:17:00+09:00",
+  "items": [
+    {
+      "id": "galaxy-campus-welcome-2027-01",
+      "title": "갤럭시 캠퍼스 새해 웰컴 페스타",
+      "organizer": "삼성전자 갤럭시 캠퍼스",
+      "category": "포인트",
+      "region": "전국",
+      "reward": "Npay 3,000포인트",
+      "summary": "기간 내 갤럭시 캠퍼스에 처음 가입하고 신규 가입 혜택 신청을 완료한 대상 회원 모두에게 포인트 전환 쿠폰을 지급해요. 구매할 필요 없어요.",
+      "kind": "guaranteed",
+      "costWon": 0,
+      "rewardType": "points",
+      "participation": "signup",
+      "startAt": "2027-01-01T00:00:00+09:00",
+      "endAt": "2027-02-01T00:00:00+09:00",
+      "period": "2027. 1. 1. ~ 1. 31.",
+      "usePeriod": "쿠폰 즉시 지급 · 지급 후 30일 내 등록",
+      "location": "갤럭시 캠퍼스 공식 웹사이트",
+      "eligibility": "갤럭시 캠퍼스 신규 가입 자격을 충족하고 1월 중 가입·응모한 회원 (기존 가입자 제외)",
+      "conditions": [
+        "갤럭시 캠퍼스 가입 자격 충족 및 기간 내 신규 가입",
+        "신규 가입 혜택 응모 완료 (1인 1회)",
+        "쿠폰 지급 후 30일 내 Npay에 등록"
+      ],
+      "steps": [
+        "갤럭시 캠퍼스 공식 행사 페이지에서 신규 회원 가입 혜택을 확인해요.",
+        "가입·본인 인증 후 쿠폰 받기 및 응모를 완료해요.",
+        "제휴 브랜드 쿠폰함의 포인트 쿠폰을 확인해 Npay에 등록해요."
+      ],
+      "caution": "가입만으로 자동 지급되는 것이 아니에요. 별도 응모가 필요하고 가입 자격·개인정보 동의 조건이 있어요. 구매나 추천인 입력은 필요 없으며, 행사가 조기 종료될 수 있으니 공식 안내를 다시 확인하세요.",
+      "sourceName": "삼성전자 갤럭시 캠퍼스 공식 새해맞이 웰컴 페스타",
+      "sourceUrl": "https://www.samsungebiz.com/event/galaxycampus/gcseventhub/",
+      "verifiedOn": "2027-01-01",
+      "reviewBy": "2027-01-02"
+    },
+    {
+      "id": "emart-suji-2027-0101",
+      "title": "이마트 수지점 신년 양갱",
+      "organizer": "이마트 수지점",
+      "category": "생활",
+      "region": "경기",
+      "reward": "양갱 증정",
+      "summary": "새해 첫날 매장에 입장하는 고객에게 양갱을 증정하는 행사예요.",
+      "kind": "firstCome",
+      "startAt": "2027-01-01T00:00:00+09:00",
+      "endAt": "2027-01-02T00:00:00+09:00",
+      "period": "2027. 1. 1. 하루 (매장 운영시간 중)",
+      "usePeriod": "1월 1일, 입장 시",
+      "location": "수지점 지하 1층~2층 매장 입구",
+      "eligibility": "수지점 입장 고객 선착순 250명",
+      "conditions": [
+        "1월 1일 이마트 수지점 입장 고객",
+        "선착순 수량 250명 이내",
+        "소진 여부를 현장에서 확인"
+      ],
+      "steps": [
+        "수지점 매장 입구에서 신년 고객 감사 행사 여부를 확인해요.",
+        "현장 안내에 따라 증정 수량이 남아 있으면 양갱을 받아요."
+      ],
+      "caution": "구매 조건은 공지에 기재되어 있지 않아요. 배부 시작 시각·층별 수량·남은 수량은 확인되지 않았어요. 소진 시 종료.",
+      "sourceName": "이마트 공식 공지 · 단독 신년 행사 양갱 증정",
+      "sourceUrl": "https://store.emart.com/news/notice_view.do?seq=72731",
+      "verifiedOn": "2027-01-01",
+      "reviewBy": "2027-01-02",
+      "costWon": 0,
+      "rewardType": "gift",
+      "participation": "visit"
+    },
+    {
+      "id": "suwon-museums-free-2027",
+      "title": "수원시 박물관 3곳 무료 관람",
+      "organizer": "수원특례시",
+      "category": "문화",
+      "region": "경기",
+      "reward": "일반 입장료 0원",
+      "summary": "새해부터 수원박물관, 수원화성박물관, 수원광교박물관 일반 개인 관람료가 무료로 전환돼요.",
+      "kind": "allEligible",
+      "startAt": "2027-01-01T00:00:00+09:00",
+      "endAt": null,
+      "period": "2027. 1. 1.부터 (종료일 공지 없음)",
+      "usePeriod": "각 박물관 운영일 및 운영시간",
+      "location": "수원박물관·수원화성박물관·수원광교박물관",
+      "eligibility": "누구나 (일반 개인 관람)",
+      "conditions": [
+        "일반 개인 관람인지 확인",
+        "선택한 박물관 운영일과 입장 마감 시간 확인",
+        "특별기획전·대관전 여부 확인"
+      ],
+      "steps": [
+        "방문할 박물관을 고르고 운영일과 시간을 확인해요.",
+        "일반 전시를 방문해 무료로 관람해요."
+      ],
+      "caution": "국제교류전 등 일부 특별기획전과 대관전은 별도 요금이 있을 수 있어요. 일반 무료 관람과 휴관일은 별개예요.",
+      "sourceName": "수원특례시 2026.12.30 보도자료",
+      "sourceUrl": "https://www.suwon.go.kr/web/board/BD_board.view.do?bbsCd=1043&seq=20261230094708528",
+      "verifiedOn": "2027-01-01",
+      "reviewBy": "2027-01-02",
+      "costWon": 0,
+      "rewardType": "service",
+      "participation": "visit"
+    },
+    {
+      "id": "acc-winter-2027",
+      "title": "ACC 아시아의 겨울과 새해",
+      "organizer": "국립아시아문화전당",
+      "category": "문화",
+      "region": "광주",
+      "reward": "자유 관람 0원",
+      "summary": "아시아 여러 나라의 겨울 풍경과 새해 풍습을 책, 사진, 영상, 소품으로 만나보는 특별전이에요.",
+      "kind": "allEligible",
+      "startAt": "2026-12-15T00:00:00+09:00",
+      "endAt": "2027-02-01T00:00:00+09:00",
+      "period": "2026. 12. 15. ~ 2027. 1. 31.",
+      "usePeriod": "화·목·금·일 10~18시, 수·토 10~20시, 월 휴관",
+      "location": "광주 국립아시아문화전당 문화정보원 도서관 이벤트홀(B3)",
+      "eligibility": "모든 연령, 자유 관람",
+      "conditions": [
+        "운영일 및 공휴일 운영 여부 확인",
+        "도서관 이벤트홀 B3 위치 확인"
+      ],
+      "steps": [
+        "운영시간을 확인한 뒤 도서관 이벤트홀로 방문해요.",
+        "별도 예매 없이 전시를 관람해요."
+      ],
+      "caution": "상세 페이지의 현재 전시 기간은 1월 31일까지로 표시되어 있어요. 포스터에는 다른 날짜가 있어 변경 여부를 운영기관에서 확인하는 게 좋아요.",
+      "sourceName": "국립아시아문화전당 공식 전시 상세",
+      "sourceUrl": "https://www.acc.go.kr/main/exhibition.do?PID=0202&action=Read&bnkey=EM_0000010454",
+      "verifiedOn": "2027-01-01",
+      "reviewBy": "2027-01-02",
+      "costWon": 0,
+      "rewardType": "service",
+      "participation": "visit"
+    },
+    {
+      "id": "songpa-art-2027-01",
+      "title": "새해 소망을 그려요",
+      "organizer": "송파 청년아티스트센터",
+      "category": "체험",
+      "region": "서울",
+      "reward": "초등학생 미술 체험 0원",
+      "summary": "새해 소망을 표현하는 어린이 미술 프로그램이에요.",
+      "kind": "firstCome",
+      "startAt": "2026-12-22T16:00:00+09:00",
+      "endAt": "2027-01-09T01:00:00+09:00",
+      "period": "2026. 12. 22. 16:00 ~ 2027. 1. 9. 01:00",
+      "usePeriod": "2027. 1. 2. ~ 1. 9. 중 선택 회차",
+      "location": "송파 청년아티스트센터",
+      "eligibility": "초등학생, 회차 정원 5명, 예약당 1명",
+      "conditions": [
+        "참여자가 초등학생인지 확인",
+        "원하는 회차의 정원·신청 가능 여부 확인",
+        "해당 이용일의 접수 마감 시각 확인"
+      ],
+      "steps": [
+        "서울시 공공서비스예약에서 프로그램명을 검색해요.",
+        "원하는 회차의 신청 조건과 남은 정원을 확인해요.",
+        "예약 확정 여부와 방문일을 체크해요."
+      ],
+      "caution": "회차별 선착순이므로 기간 중에도 마감될 수 있어요. 이용 당일 01:00까지 접수 기준이 표시되어 있으며 취소는 이용일 하루 전까지예요.",
+      "sourceName": "서울특별시 공공서비스예약 공식 안내",
+      "sourceUrl": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261212134919156916",
+      "verifiedOn": "2027-01-01",
+      "reviewBy": "2027-01-02",
+      "costWon": 0,
+      "rewardType": "service",
+      "participation": "simple"
+    },
+    {
+      "id": "seoul-life-museum-family-2027",
+      "title": "생활사박물관 가족 액자 만들기",
+      "organizer": "서울생활사박물관",
+      "category": "체험",
+      "region": "서울",
+      "reward": "가족 체험 교육비 0원",
+      "summary": "옛 생활문화를 살펴보고 가족 캔버스 액자를 만드는 겨울방학 체험이에요.",
+      "kind": "firstCome",
+      "startAt": "2026-12-17T09:00:00+09:00",
+      "endAt": "2027-01-07T16:00:00+09:00",
+      "period": "2026. 12. 17. 09:00 ~ 2027. 1. 7. 16:00",
+      "usePeriod": "1.13~15, 1.20~22 (10~12시 또는 13:30~15:30)",
+      "location": "서울 노원구 서울생활사박물관",
+      "eligibility": "초등학생 동반 가족(2027년 예비 초등학생 포함), 회차당 약 10가족",
+      "conditions": [
+        "대상 연령 및 가족 조건 확인",
+        "기간 중 1회만 신청 가능",
+        "예약 확정 문자 및 참여 회차 확인"
+      ],
+      "steps": [
+        "서울시 공공서비스예약에서 ‘조각조각 가족이야기 엮기’를 검색해요.",
+        "참여 가능한 회차의 정원을 확인해요.",
+        "1월 8일 발표 및 문자 안내를 확인해요."
+      ],
+      "caution": "현장 참여 교육이며 선착순으로 조기 마감될 수 있어요. 박물관 본문 마감 연도 오기는 접수기간 표 및 서울시 소식과 대조했어요.",
+      "sourceName": "서울생활사박물관 공식 교육예약",
+      "sourceUrl": "https://museum.seoul.go.kr/sulm/board/NR_boardView.do?bbsCd=1005&seq=20261208111526743",
+      "verifiedOn": "2027-01-01",
+      "reviewBy": "2027-01-02",
+      "costWon": 0,
+      "rewardType": "service",
+      "participation": "simple"
+    },
+    {
+      "id": "ddp-busking-2027-01",
+      "title": "DDP 1월 버스킹 무료 관람",
+      "organizer": "동대문디자인플라자",
+      "category": "문화",
+      "region": "서울",
+      "reward": "공연 관람 0원",
+      "summary": "DDP 어울림광장과 팔거리에서 여러 장르의 버스킹을 예약 없이 즐길 수 있어요.",
+      "kind": "allEligible",
+      "startAt": "2027-01-09T00:00:00+09:00",
+      "endAt": "2027-01-31T00:00:00+09:00",
+      "period": "2027. 1. 9. ~ 1. 30. (지정 공연일)",
+      "usePeriod": "1.9 12시, 1.13 12시, 1.15 14시, 1.16 12·14시, 1.23 12·16시, 1.24 16시, 1.30 14시",
+      "location": "서울 DDP 팔거리·어울림광장",
+      "eligibility": "누구나, 별도 예약 없는 자유 관람",
+      "conditions": [
+        "공연 예정 일자·시간 확인",
+        "기상 변화나 공연 취소 여부 확인",
+        "공연 장소(팔거리/어울림광장) 확인"
+      ],
+      "steps": [
+        "가고 싶은 공연 날짜와 장소를 골라요.",
+        "일정 변경 여부를 확인하고 공연 장소에서 자유 관람해요."
+      ],
+      "caution": "아티스트 사정, 기상 등의 사유로 일정이 바뀔 수 있어요. 기간 중 매일 공연한다는 뜻은 아니에요.",
+      "sourceName": "서울문화포털 DDP 1월 공연 일정",
+      "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160665&menuNo=200009",
+      "verifiedOn": "2027-01-01",
+      "reviewBy": "2027-01-02",
+      "costWon": 0,
+      "rewardType": "service",
+      "participation": "visit"
+    }
+  ]
+}
