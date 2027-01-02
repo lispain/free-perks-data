@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "verifiedAt": "2027-01-02T08:41:38.338+09:00",
+  "verifiedAt": "2027-01-02T09:35:25.035+09:00",
   "items": [
     {
       "id": "galaxy-campus-welcome-2027-01",
@@ -333,6 +333,210 @@
       "caution": "박물관 관람료는 무료지만 경복궁 관람과 경복궁 주차장은 별도 유료예요.",
       "sourceName": "국립민속박물관 공식 기획전 안내",
       "sourceUrl": "https://www.nfm.go.kr/user/planexhibition/home/20/selectPlanExhibitionNView.do?planExhibitionIdx=1643",
+      "verifiedOn": "2027-01-02",
+      "reviewBy": "2027-01-03"
+    },
+    {
+      "id": "maxbong-newyear-npay-2027-01",
+      "title": "맥스봉 새해 덕담 Npay 3,000원",
+      "organizer": "팀 맥소노미 (CJ올리브네트웍스)",
+      "category": "포인트",
+      "region": "전국",
+      "reward": "Npay 3,000원 포인트 쿠폰",
+      "summary": "월간 맥스봉 2026년 12월호에서 2027년 맥스봉이 다뤘으면 하는 주제를 고르고 이메일을 남기면 참여자 전원에게 네이버페이 포인트 쿠폰 3,000원을 보내는 이벤트예요. 구매할 필요 없어요.",
+      "kind": "guaranteed",
+      "costWon": 0,
+      "rewardType": "points",
+      "participation": "simple",
+      "startAt": "2026-12-28T00:00:00+09:00",
+      "endAt": "2027-01-09T00:00:00+09:00",
+      "period": "2026. 12. 28. ~ 2027. 1. 8.",
+      "usePeriod": "1월 15일 발송 (쿠폰 유효기한은 발송 시 확인)",
+      "location": "온라인 (월간 맥스봉 2026년 12월호 · Microsoft Forms)",
+      "eligibility": "참여 기간 내 덕담 주제를 선택하고 이메일을 남긴 참여자 전원 (의미 없는 답변·공란·비속어 제외)",
+      "conditions": [
+        "참여 기간 내 Microsoft Forms에서 덕담 주제 선택 및 이메일 제출",
+        "1월 13일 수령 정보 확인 이메일로 휴대전화 번호 회신",
+        "안내된 기한 내 수령 정보를 입력하지 않으면 발송이 취소될 수 있음"
+      ],
+      "steps": [
+        "월간 맥스봉 2026년 12월호에서 새해 덕담 이벤트 링크를 열어요.",
+        "맥스봉에게 듣고 싶은 이야기를 고르고 이메일 주소를 입력해 제출해요.",
+        "1월 13일 받은 수령 정보 확인 이메일에 휴대전화 번호를 회신해요."
+      ],
+      "caution": "무의미한 답변·공란·비속어 등은 증정 대상에서 제외돼요. 선물 수령에 필요한 휴대전화 번호는 참여 시 등록한 이메일로 따로 요청하며, 기한 내에 입력하지 않으면 발송이 취소될 수 있어요. 선물은 운영 사정에 따라 다른 상품으로 바뀔 수 있어요.",
+      "sourceName": "팀 맥소노미 월간 맥스봉 2026년 12월호 · 이벤트 안내",
+      "sourceUrl": "https://stibee.com/api/v1.0/emails/share/rBwnSbvaJoRrFhzm9ZEFq7w2J_CsFFk",
+      "verifiedOn": "2027-01-02",
+      "reviewBy": "2027-01-03"
+    },
+    {
+      "id": "pleos27-conference-2027",
+      "title": "현대차그룹 개발자 컨퍼런스 Pleos 27",
+      "organizer": "현대자동차그룹",
+      "category": "체험",
+      "region": "서울",
+      "reward": "무료 참가 (참가비 0원)",
+      "summary": "현대차그룹과 42dot 개발자가 기술 경험을 나누는 개발자 컨퍼런스예요. 미래 모빌리티에 관심 있는 개발자와 비즈니스 파트너라면 무료로 참가 신청할 수 있어요.",
+      "kind": "allEligible",
+      "costWon": 0,
+      "rewardType": "service",
+      "participation": "signup",
+      "startAt": "2026-12-23T09:00:00+09:00",
+      "endAt": "2027-02-03T23:30:00+09:00",
+      "period": "2026. 12. 23. 09:00 ~ 2027. 2. 3. 23:30 (참가 신청)",
+      "usePeriod": "2027. 2. 4. 09:00~18:00",
+      "location": "서울 강남구 영동대로 513 코엑스 1F~3F (그랜드볼룸·아셈볼룸·오디토리움·전시홀 D)",
+      "eligibility": "차량용 앱 생태계에 관심 있는 개발자 및 비즈니스 파트너 (미래 모빌리티에 관심 있는 개발자 누구나)",
+      "conditions": [
+        "참가 신청 기간 내 공식 홈페이지에서 참가 등록",
+        "Track·Hands-On 등 원하는 프로그램은 별도 선택·예약",
+        "참가 확정 및 프로그램 예약 여부 확인"
+      ],
+      "steps": [
+        "이벤터스 행사 페이지의 신청하기 버튼으로 Pleos 27 공식 홈페이지(pleos.ai)를 열어요.",
+        "로그인 후 참가 정보를 입력해 참가 신청을 완료해요.",
+        "관심 있는 Track과 Hands-On 프로그램을 확인해 예약해요."
+      ],
+      "caution": "참가비는 무료지만 참가 신청과 별도로 Track·Hands-On 프로그램은 직접 선택·예약해야 해요. 잔여석과 신청 확정 여부는 공개 페이지에서 확인되지 않았어요. 행사 당일 3F Hall D 앞 리셉션에서 비표를 받아야 해요.",
+      "sourceName": "이벤터스 · Pleos 27 공식 참가자 모집 안내",
+      "sourceUrl": "https://event-us.kr/pleos27/event/143387",
+      "verifiedOn": "2027-01-02",
+      "reviewBy": "2027-01-03"
+    },
+    {
+      "id": "teheran-coffee-club-221-2027",
+      "title": "테헤란로커피클럽 221회",
+      "organizer": "스타트업얼라이언스",
+      "category": "체험",
+      "region": "서울",
+      "reward": "무료 참가 (참가비 0원)",
+      "summary": "에이전트 시대를 서로 다른 시선으로 바라본 두 창업가의 고민과 시행착오를 듣는 테헤란로커피클럽 221회 세미나예요. 사전 신청자만 참석할 수 있고 참가비는 무료예요.",
+      "kind": "allEligible",
+      "costWon": 0,
+      "rewardType": "service",
+      "participation": "signup",
+      "startAt": "2026-12-21T16:30:00+09:00",
+      "endAt": "2027-01-19T10:00:00+09:00",
+      "period": "2026. 12. 21. 16:30 ~ 2027. 1. 19. 10:00 (참가 신청)",
+      "usePeriod": "2027. 1. 20. 09:00~10:30",
+      "location": "서울 강남구 역삼동 705-22 패스트파이브 선릉센트럴점 B3",
+      "eligibility": "사전 신청자 (현장 등록 미운영)",
+      "conditions": [
+        "신청 기간 내 이벤터스에서 사전 신청 완료",
+        "현장 등록은 받지 않으므로 사전 신청자만 입장",
+        "주차 공간 없음 확인"
+      ],
+      "steps": [
+        "이벤터스 행사 페이지에서 신청하기를 눌러 참가 신청을 완료해요.",
+        "신청 확정 및 행사 안내 메일을 확인해요.",
+        "1월 20일 09시까지 패스트파이브 선릉센트럴점 B3로 방문해요."
+      ],
+      "caution": "행사 페이지에는 좌석 수와 선착순 여부가 안내되어 있지 않아요. 신청 후 참가 확정 여부는 신청 단계에서 확인해야 해요. 현장 등록은 받지 않으며 주차 공간이 없어요.",
+      "sourceName": "이벤터스 · 테헤란로커피클럽 221회 공식 안내",
+      "sourceUrl": "https://event-us.kr/startupall/event/142799",
+      "verifiedOn": "2027-01-02",
+      "reviewBy": "2027-01-03"
+    },
+    {
+      "id": "snu-moa-why-plants-2027",
+      "title": "서울대미술관 식물이라는 질문: Why Plants?",
+      "organizer": "서울대학교미술관",
+      "category": "문화",
+      "region": "서울",
+      "reward": "전시 관람 0원",
+      "summary": "식물이 미술가들의 오랜 탐구 대상이자 새로운 표현의 출발점이 되어 온 과정을 회화, 사진, 설치, 미디어아트로 살펴보는 전시예요. 관람료는 무료예요.",
+      "kind": "allEligible",
+      "costWon": 0,
+      "rewardType": "service",
+      "participation": "visit",
+      "startAt": "2027-01-08T00:00:00+09:00",
+      "endAt": "2027-03-29T00:00:00+09:00",
+      "period": "2027. 1. 8. ~ 3. 28.",
+      "usePeriod": "화~일 10:00~18:00 (입장 마감 17:30), 월요일·구정 당일 휴관",
+      "location": "서울 관악구 관악로 1 서울대학교미술관 전관",
+      "eligibility": "누구나 (별도 사전 신청 없음, 20명 이상 단체는 사전 신청)",
+      "conditions": [
+        "운영일(화~일)과 입장 마감 17:30 확인",
+        "매주 월요일·구정 당일(2/7 표기) 휴관",
+        "20명 이상 단체는 사전에 단체관람신청서 제출"
+      ],
+      "steps": [
+        "서울문화포털 또는 서울대학교미술관 홈페이지에서 전시와 관람시간을 확인해요.",
+        "방문 일정을 정해 관악캠퍼스 서울대학교미술관을 찾아가요.",
+        "입장 마감 전에 들어가 무료로 전시를 관람해요."
+      ],
+      "caution": "서울문화포털에는 구정 당일(2/7) 휴관으로 표시되어 있어 실제 설 연휴 일정은 방문 전 미술관 공지로 다시 확인하는 게 좋아요. 15세 미만은 보호자가 함께해야 하고, 음료·음식 반입과 내부 촬영은 제한돼요.",
+      "sourceName": "서울문화포털 · 서울대학교미술관 전시 안내",
+      "sourceUrl": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160705&menuNo=200009",
+      "verifiedOn": "2027-01-02",
+      "reviewBy": "2027-01-03"
+    },
+    {
+      "id": "glary-utilities-pro-2027-01",
+      "title": "Glary Utilities Pro 1년 라이선스",
+      "organizer": "Glarysoft",
+      "category": "생활",
+      "region": "전국",
+      "reward": "Glary Utilities Pro 1년 라이선스",
+      "summary": "PC 정리 프로그램 Glary Utilities Pro의 1년 라이선스 키를 이메일만 입력해 무료로 받는 행사예요. 사람 확인을 거쳐 키를 즉시 받을 수 있어요.",
+      "kind": "guaranteed",
+      "costWon": 0,
+      "rewardType": "service",
+      "participation": "simple",
+      "startAt": "2026-12-07T14:00:00+09:00",
+      "endAt": "2027-01-09T14:00:00+09:00",
+      "period": "2026. 12. 7. ~ 2027. 1. 8. (뉴욕시간 기준)",
+      "usePeriod": "라이선스 발급 후 1년",
+      "location": "Glarysoft 공식 홈페이지 (온라인)",
+      "eligibility": "이메일을 입력하고 사람 확인과 키 받기를 완료한 참여자",
+      "conditions": [
+        "행사 기간 내 공식 페이지에서 유효한 이메일 입력",
+        "'Verify you are human' 사람 확인 체크",
+        "'Get My Key Now'를 눌러 라이선스 키 받기"
+      ],
+      "steps": [
+        "Glarysoft 공식 giveaway 페이지에서 이메일을 입력해요.",
+        "'Verify you are human' 확인을 체크하고 'Get My Key Now'를 눌러요.",
+        "받은 라이선스 키로 Glary Utilities Pro 1년 라이선스를 등록해요."
+      ],
+      "caution": "기간은 뉴욕시간 기준 2026년 12월 7일부터 2027년 1월 8일까지로만 안내되어 있어요. 정확한 종료 시각은 표기되지 않아 KST 기준 2027년 1월 9일 14:00까지로 보수적으로 잡았어요. 키 수량과 사람 확인 통과 여부는 확인되지 않았어요.",
+      "sourceName": "Glarysoft 공식 Giveaway 페이지",
+      "sourceUrl": "https://www.glarysoft.com/giveaway/gup_aomeitech/",
+      "verifiedOn": "2027-01-02",
+      "reviewBy": "2027-01-03"
+    },
+    {
+      "id": "fastcampus-fastbook-coupon-2027-01",
+      "title": "패스트캠퍼스 신규 회원 FastBook 100% 쿠폰",
+      "organizer": "패스트캠퍼스",
+      "category": "생활",
+      "region": "전국",
+      "reward": "FastBook 100% 할인 쿠폰 1장",
+      "summary": "패스트캠퍼스에 1월 중 처음 가입하면 FastBook PDF 전자책 45종 중 1권을 무료로 결제할 수 있는 100% 할인 쿠폰을 즉시 보내줘요. 쿠폰은 가입 당일에만 써야 해요.",
+      "kind": "guaranteed",
+      "costWon": 0,
+      "rewardType": "coupon",
+      "participation": "signup",
+      "startAt": "2027-01-01T00:00:00+09:00",
+      "endAt": "2027-02-01T00:00:00+09:00",
+      "period": "2027. 1. 1. ~ 1. 31.",
+      "usePeriod": "가입일(당일)에만 사용 가능 · 미사용 시 자동 소멸",
+      "location": "패스트캠퍼스 공식 홈페이지 (온라인)",
+      "eligibility": "2027년 1월 1일~1월 31일 패스트캠퍼스에 신규 가입한 회원",
+      "conditions": [
+        "기간 내 패스트캠퍼스 신규 회원가입 완료",
+        "마이페이지 쿠폰내역에서 100% 할인 쿠폰 확인 (가입 즉시 자동 발급)",
+        "FastBook 45종 중 1권 결제 시 가입 당일 쿠폰 사용"
+      ],
+      "steps": [
+        "패스트캠퍼스 공식 이벤트 페이지에서 신규 가입 혜택을 확인해요.",
+        "회원가입을 완료하고 마이페이지 쿠폰내역에서 100% 할인 쿠폰을 확인해요.",
+        "가입 당일 FastBook 목록에서 원하는 1종을 골라 결제할 때 쿠폰을 적용해요."
+      ],
+      "caution": "쿠폰 발급은 확정이지만 준비된 수량이 모두 소진되면 사전 예고 없이 조기 종료될 수 있고, 쿠폰을 가지고 있어도 사용하지 못할 수 있어요. 전자책 수령이 보장되는 것은 아니에요. 50%·30% 할인 쿠폰 등 다른 쿠폰은 이 혜택에서 제외했고, 100% 쿠폰은 가입 당일만 유효해요.",
+      "sourceName": "패스트캠퍼스 신규 회원 가입 이벤트 페이지",
+      "sourceUrl": "https://fastcampus.co.kr/event_online_welcome",
       "verifiedOn": "2027-01-02",
       "reviewBy": "2027-01-03"
     }
